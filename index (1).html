@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frontend Mentor | Notifications page</title>
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="notifications">
+    <header class="header">
+      <h1>
+        Notifications
+        <span class="count" id="unread-count" aria-live="polite">3</span>
+      </h1>
+      <button type="button" class="mark-all" id="mark-all">Mark all as read</button>
+    </header>
+
+    <ul class="list">
+      <li class="item unread">
+        <img class="avatar" src="./assets/images/avatar-mark-webber.webp" alt="">
+        <div class="content">
+          <p>
+            <a href="#" class="name">Mark Webber</a>
+            reacted to your recent post
+            <a href="#" class="post">My first tournament today!</a>
+            <span class="dot" role="img" aria-label="unread"></span>
+          </p>
+          <p class="time">1m ago</p>
+        </div>
+      </li>
+
+      <li class="item unread">
+        <img class="avatar" src="./assets/images/avatar-angela-gray.webp" alt="">
+        <div class="content">
+          <p>
+            <a href="#" class="name">Angela Gray</a>
+            followed you
+            <span class="dot" role="img" aria-label="unread"></span>
+          </p>
+          <p class="time">5m ago</p>
+        </div>
+      </li>
+
+      <li class="item unread">
+        <img class="avatar" src="./assets/images/avatar-jacob-thompson.webp" alt="">
+        <div class="content">
+          <p>
+            <a href="#" class="name">Jacob Thompson</a>
+            has joined your group
+            <a href="#" class="group">Chess Club</a>
+            <span class="dot" role="img" aria-label="unread"></span>
+          </p>
+          <p class="time">1 day ago</p>
+        </div>
+      </li>
+
+      <li class="item">
+        <img class="avatar" src="./assets/images/avatar-rizky-hasanuddin.webp" alt="">
+        <div class="content">
+          <p>
+            <a href="#" class="name">Rizky Hasanuddin</a>
+            sent you a private message
+          </p>
+          <p class="time">5 days ago</p>
+          <a href="#" class="message">
+            Hello, thanks for setting up the Chess Club. I’ve been a member for a few weeks now and
+            I’m already having lots of fun and improving my game.
+          </a>
+        </div>
+      </li>
+
+      <li class="item">
+        <img class="avatar" src="./assets/images/avatar-kimberly-smith.webp" alt="">
+        <div class="content">
+          <p>
+            <a href="#" class="name">Kimberly Smith</a>
+            commented on your picture
+          </p>
+          <p class="time">1 week ago</p>
+        </div>
+        <a href="#" class="picture">
+          <img src="./assets/images/image-chess.webp" alt="Your picture">
+        </a>
+      </li>
+
+      <li class="item">
+        <img class="avatar" src="./assets/images/avatar-nathan-peterson.webp" alt="">
+        <div class="content">
+          <p>
+            <a href="#" class="name">Nathan Peterson</a>
+            reacted to your recent post
+            <a href="#" class="post">5 end-game strategies to increase your win rate</a>
+          </p>
+          <p class="time">2 weeks ago</p>
+        </div>
+      </li>
+
+      <li class="item">
+        <img class="avatar" src="./assets/images/avatar-anna-kim.webp" alt="">
+        <div class="content">
+          <p>
+            <a href="#" class="name">Anna Kim</a>
+            left the group
+            <a href="#" class="group">Chess Club</a>
+          </p>
+          <p class="time">2 weeks ago</p>
+        </div>
+      </li>
+    </ul>
+  </main>
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by Tamerlan.
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>

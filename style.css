@@ -1,0 +1,257 @@
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("./assets/fonts/PlusJakartaSans-VariableFont_wght.ttf") format("truetype");
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+:root {
+  --red-500: hsl(1, 90%, 64%);
+  --blue-950: hsl(219, 85%, 26%);
+  --white: hsl(0, 100%, 100%);
+  --navy-50: hsl(210, 60%, 98%);
+  --blue-100: hsl(211, 68%, 94%);
+  --navy-100: hsl(205, 33%, 90%);
+  --gray-500: hsl(219, 14%, 63%);
+  --gray-600: hsl(219, 12%, 42%);
+  --navy-950: hsl(224, 21%, 14%);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Mobil dizayn əsasdır, böyük ekran üçün aşağıda media query var */
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.125rem;
+  color: var(--gray-600);
+  background-color: var(--white);
+}
+
+.notifications {
+  width: 100%;
+  padding: 1.5rem 1rem;
+  background-color: var(--white);
+}
+
+/* Başlıq */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+h1 {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  font-size: 1.25rem;
+  font-weight: 800;
+  line-height: 1.5625rem;
+  color: var(--navy-950);
+}
+
+.count {
+  min-width: 2rem;
+  border-radius: 6px;
+  background-color: var(--blue-950);
+  color: var(--white);
+  font-size: 1rem;
+  text-align: center;
+}
+
+.mark-all {
+  border: none;
+  background: none;
+  font: inherit;
+  color: var(--gray-600);
+  cursor: pointer;
+}
+
+/* Bildirişlər */
+.list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6875rem;
+}
+
+.item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8125rem;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.item.unread {
+  background-color: var(--navy-50);
+}
+
+.avatar {
+  width: 2.4375rem;
+  height: 2.4375rem;
+}
+
+/* flex: 1 mətnə qalan bütün yeri verir */
+.content {
+  flex: 1;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.name,
+.post,
+.group {
+  font-weight: 800;
+}
+
+.name {
+  margin-right: 0.25rem;
+  color: var(--navy-950);
+}
+
+.group {
+  color: var(--blue-950);
+}
+
+.name:hover,
+.post:hover,
+.group:hover,
+.mark-all:hover {
+  color: var(--blue-950);
+}
+
+.group:hover {
+  text-decoration: underline;
+}
+
+/* qırmızı nöqtə yalnız oxunmamış bildirişdə görünür */
+.dot {
+  display: none;
+}
+
+.unread .dot {
+  display: inline-block;
+  width: 0.5rem;
+  height: 0.5rem;
+  margin-left: 0.25rem;
+  border-radius: 50%;
+  background-color: var(--red-500);
+}
+
+.time {
+  margin-top: 0.1875rem;
+  color: var(--gray-500);
+}
+
+.message {
+  display: block;
+  margin-top: 0.75rem;
+  padding: 1rem;
+  border: 1px solid var(--navy-100);
+  border-radius: 5px;
+}
+
+.message:hover {
+  background-color: var(--blue-100);
+  border-color: var(--blue-100);
+}
+
+.picture {
+  display: block;
+  width: 2.4375rem;
+  height: 2.4375rem;
+  border-radius: 7px;
+}
+
+.picture img {
+  display: block;
+  width: 100%;
+}
+
+.picture:hover {
+  box-shadow: 0 0 0 3px var(--blue-100);
+}
+
+/* klaviatura ilə gəzəndə fokus görünsün */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--blue-950);
+  outline-offset: 2px;
+}
+
+.attribution {
+  margin-top: auto;
+  padding: 1rem;
+  text-align: center;
+  font-size: 0.6875rem;
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+/* Desktop */
+@media (min-width: 768px) {
+  body {
+    padding-top: 4rem;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    background-color: var(--navy-50);
+  }
+
+  .notifications {
+    max-width: 45.625rem;
+    margin: 0 auto 2rem;
+    padding: 1.875rem;
+    border-radius: 15px;
+    box-shadow: 0 1rem 3rem hsla(219, 85%, 26%, 0.05);
+  }
+
+  .header {
+    margin-bottom: 2rem;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+    line-height: 1.875rem;
+  }
+
+  .list {
+    gap: 0.5rem;
+  }
+
+  .item {
+    gap: 1.1875rem;
+    padding: 1rem 1.25rem;
+  }
+
+  .avatar {
+    width: 2.8125rem;
+    height: 2.8125rem;
+  }
+
+  .message {
+    padding: 1.125rem 1.1875rem;
+    line-height: 1.3125rem;
+  }
+
+  .picture {
+    width: 2.8125rem;
+    height: 2.8125rem;
+  }
+}
